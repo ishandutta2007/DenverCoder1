@@ -283,11 +283,11 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#1](https://github.com/ishandutta2007/Awesome-Terminal-System-Information-Neofetch-Alternatives/pull/1) in [ishandutta2007/Awesome-Terminal-System-Information-Neofetch-Alternatives](https://github.com/ishandutta2007/Awesome-Terminal-System-Information-Neofetch-Alternatives)
-2. 🗣 Commented on [#1](https://github.com/ishandutta2007/Awesome-Terminal-System-Information-Neofetch-Alternatives/issues/1) in [ishandutta2007/Awesome-Terminal-System-Information-Neofetch-Alternatives](https://github.com/ishandutta2007/Awesome-Terminal-System-Information-Neofetch-Alternatives)
-3. ❌ Closed PR [#1](https://github.com/ishandutta2007/Awesome-IT-Event-Management-Alerting/pull/1) in [ishandutta2007/Awesome-IT-Event-Management-Alerting](https://github.com/ishandutta2007/Awesome-IT-Event-Management-Alerting)
-4. 🗣 Commented on [#1](https://github.com/ishandutta2007/Awesome-IT-Event-Management-Alerting/issues/1) in [ishandutta2007/Awesome-IT-Event-Management-Alerting](https://github.com/ishandutta2007/Awesome-IT-Event-Management-Alerting)
-5. ❌ Closed PR [#1](https://github.com/ishandutta2007/Awesome-Immutable-Backup-Storage-Worm-Locking/pull/1) in [ishandutta2007/Awesome-Immutable-Backup-Storage-Worm-Locking](https://github.com/ishandutta2007/Awesome-Immutable-Backup-Storage-Worm-Locking)
+1. ❌ Closed PR [#177](https://github.com/ishandutta2007/beautiful-github-homepage/pull/177) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
+2. 🗣 Commented on [#177](https://github.com/ishandutta2007/beautiful-github-homepage/issues/177) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
+3. ❌ Closed PR [#178](https://github.com/ishandutta2007/beautiful-github-homepage/pull/178) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
+4. 🗣 Commented on [#178](https://github.com/ishandutta2007/beautiful-github-homepage/issues/178) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
+5. 🗣 Commented on [#179](https://github.com/ishandutta2007/beautiful-github-homepage/issues/179) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
 <!--END_SECTION:activity-->
 
 </details>
