@@ -283,8 +283,8 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#2](https://github.com/ishandutta2007/Awesome-Edge-Ready-LLM-Models/issues/2) in [ishandutta2007/Awesome-Edge-Ready-LLM-Models](https://github.com/ishandutta2007/Awesome-Edge-Ready-LLM-Models)
-2. 🗣 Commented on [#2](https://github.com/ishandutta2007/Awesome-Ecommerce-AI-Agents/issues/2) in [ishandutta2007/Awesome-Ecommerce-AI-Agents](https://github.com/ishandutta2007/Awesome-Ecommerce-AI-Agents)
+1. ❌ Closed PR [#1](https://github.com/ishandutta2007/Awesome-Transactional-Cloud-Database-OLTP/pull/1) in [ishandutta2007/Awesome-Transactional-Cloud-Database-OLTP](https://github.com/ishandutta2007/Awesome-Transactional-Cloud-Database-OLTP)
+2. 🗣 Commented on [#1](https://github.com/ishandutta2007/Awesome-Transactional-Cloud-Database-OLTP/issues/1) in [ishandutta2007/Awesome-Transactional-Cloud-Database-OLTP](https://github.com/ishandutta2007/Awesome-Transactional-Cloud-Database-OLTP)
 3. 🗣 Commented on [#2](https://github.com/ishandutta2007/Awesome-Customer-Research-Agent/issues/2) in [ishandutta2007/Awesome-Customer-Research-Agent](https://github.com/ishandutta2007/Awesome-Customer-Research-Agent)
 4. 🗣 Commented on [#3](https://github.com/ishandutta2007/notebooklm-api/issues/3) in [ishandutta2007/notebooklm-api](https://github.com/ishandutta2007/notebooklm-api)
 5. 🗣 Commented on [#7](https://github.com/ishandutta2007/notebooklm-api/issues/7) in [ishandutta2007/notebooklm-api](https://github.com/ishandutta2007/notebooklm-api)
