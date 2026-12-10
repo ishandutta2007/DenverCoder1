@@ -283,8 +283,8 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#180](https://github.com/ishandutta2007/beautiful-github-homepage/issues/180) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
-2. ❌ Closed PR [#180](https://github.com/ishandutta2007/beautiful-github-homepage/pull/180) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
+1. ❌ Closed PR [#1](https://github.com/ishandutta2007/Awesome-Shift-Bidding-Workforce-Scheduling/pull/1) in [ishandutta2007/Awesome-Shift-Bidding-Workforce-Scheduling](https://github.com/ishandutta2007/Awesome-Shift-Bidding-Workforce-Scheduling)
+2. 🗣 Commented on [#1](https://github.com/ishandutta2007/Awesome-Shift-Bidding-Workforce-Scheduling/issues/1) in [ishandutta2007/Awesome-Shift-Bidding-Workforce-Scheduling](https://github.com/ishandutta2007/Awesome-Shift-Bidding-Workforce-Scheduling)
 3. 🗣 Commented on [#2](https://github.com/ishandutta2007/Awesome-Customer-Research-Agent/issues/2) in [ishandutta2007/Awesome-Customer-Research-Agent](https://github.com/ishandutta2007/Awesome-Customer-Research-Agent)
 4. 🗣 Commented on [#3](https://github.com/ishandutta2007/notebooklm-api/issues/3) in [ishandutta2007/notebooklm-api](https://github.com/ishandutta2007/notebooklm-api)
 5. 🗣 Commented on [#7](https://github.com/ishandutta2007/notebooklm-api/issues/7) in [ishandutta2007/notebooklm-api](https://github.com/ishandutta2007/notebooklm-api)
