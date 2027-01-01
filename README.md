@@ -283,11 +283,11 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#2](https://github.com/ishandutta2007/OpenSkydive/issues/2) in [ishandutta2007/OpenSkydive](https://github.com/ishandutta2007/OpenSkydive)
-2. 🗣 Commented on [#3](https://github.com/ishandutta2007/OpenSkydive/issues/3) in [ishandutta2007/OpenSkydive](https://github.com/ishandutta2007/OpenSkydive)
-3. 🗣 Commented on [#4](https://github.com/ishandutta2007/OpenSkydive/issues/4) in [ishandutta2007/OpenSkydive](https://github.com/ishandutta2007/OpenSkydive)
-4. 🗣 Commented on [#1](https://github.com/ishandutta2007/beautiful-github-homepage/issues/1) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
-5. 🗣 Commented on [#2](https://github.com/ishandutta2007/beautiful-github-homepage/issues/2) in [ishandutta2007/beautiful-github-homepage](https://github.com/ishandutta2007/beautiful-github-homepage)
+1. ❌ Closed PR [#1](https://github.com/ishandutta2007/opencv-map-animations/pull/1) in [ishandutta2007/opencv-map-animations](https://github.com/ishandutta2007/opencv-map-animations)
+2. 🗣 Commented on [#1](https://github.com/ishandutta2007/opencv-map-animations/issues/1) in [ishandutta2007/opencv-map-animations](https://github.com/ishandutta2007/opencv-map-animations)
+3. 🗣 Commented on [#2](https://github.com/ishandutta2007/OpenSkydive/issues/2) in [ishandutta2007/OpenSkydive](https://github.com/ishandutta2007/OpenSkydive)
+4. 🗣 Commented on [#3](https://github.com/ishandutta2007/OpenSkydive/issues/3) in [ishandutta2007/OpenSkydive](https://github.com/ishandutta2007/OpenSkydive)
+5. 🗣 Commented on [#4](https://github.com/ishandutta2007/OpenSkydive/issues/4) in [ishandutta2007/OpenSkydive](https://github.com/ishandutta2007/OpenSkydive)
 <!--END_SECTION:activity-->
 
 </details>
